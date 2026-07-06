@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Testador de Senhas Absurdas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>As Senhas Mais Absurdas</h1>
+        <p>Descubra se a sua senha é uma piada para os hackers.</p>
+    </header>
+
+    <main>
+        <section class="card-container">
+            <h2>Teste sua "Segurança"</h2>
+            <div class="input-group">
+                <input type="text" id="passwordInput" placeholder="Digite uma senha aqui...">
+            </div>
+            
+            <div id="feedbackContainer" class="feedback hidden">
+                <div class="meter-bar"><div id="meterProgress"></div></div>
+                <p id="verdictText">Esperando você digitar...</p>
+                <p id="timeToHack">Tempo para hackear: <span id="timeValue">-</span></p>
+            </div>
+        </section>
+
+        <section class="card-container text-center">
+            <h2>Gerador de Senha Sem Vergonha</h2>
+            <p>Crie uma senha que não faça um hacker rir de você.</p>
+            <div class="generator-box">
+                <input type="text" id="generatedPassword" readonly placeholder="Sua nova senha aparecerá aqui">
+                <button id="btnGenerate">Gerar Senha Forte</button>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-center">O Mural da Vergonha</h2>
+            <div class="grid-hall" id="hallOfShame">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Feito com 🧠 (e sem usar '123456' como senha).</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
